@@ -2,6 +2,7 @@
 
 | Timestamp (UTC) | City | Title | Image URL | Article URL | Status |
 |-----------------|------|-------|-----------|-------------|--------|
+| 2026-11-30T03:45:00Z | Singapore | Singapore City Guide: Marina Bay, Gardens by the Bay, Hawker Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796010176/cityvora/cities/singapore-guide-featured.jpg | https://cityvora.vercel.app/cities/singapore/ | Published (awaiting Vercel deploy) |
 | 2026-11-29T03:43:00Z | Tokyo | Tokyo City Guide: Skytree, Shibuya, Temples, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1795923787/cityvora/cities/tokyo-guide-featured.jpg | https://cityvora.vercel.app/cities/tokyo/ | Published (awaiting Vercel deploy) |
 | 2026-11-28T03:46:00Z | Copenhagen | Copenhagen City Guide: Nyhavn, Tivoli, Design, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1795837524/cityvora/cities/copenhagen-guide-featured.jpg | https://cityvora.vercel.app/cities/copenhagen/ | Published (awaiting Vercel deploy) |
 | 2026-11-27T03:44:00Z | Helsinki | Helsinki City Guide: Cathedral, Suomenlinna, Saunas, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1795751069/cityvora/cities/helsinki-guide-featured.jpg | https://cityvora.vercel.app/cities/helsinki/ | Published (awaiting Vercel deploy) |
