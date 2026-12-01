@@ -2,6 +2,7 @@
 
 | Timestamp (UTC) | City | Title | Image URL | Article URL | Status |
 |-----------------|------|-------|-----------|-------------|--------|
+| 2026-12-01T03:45:00Z | Porto | Porto City Guide: Ribeira, Dom Luís Bridge, Port Wine and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796096620/cityvora/cities/porto-guide-featured.jpg | https://cityvora.vercel.app/cities/porto/ | Published (awaiting Vercel deploy) |
 | 2026-11-30T03:45:00Z | Singapore | Singapore City Guide: Marina Bay, Gardens by the Bay, Hawker Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796010176/cityvora/cities/singapore-guide-featured.jpg | https://cityvora.vercel.app/cities/singapore/ | Published (awaiting Vercel deploy) |
 | 2026-11-29T03:43:00Z | Tokyo | Tokyo City Guide: Skytree, Shibuya, Temples, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1795923787/cityvora/cities/tokyo-guide-featured.jpg | https://cityvora.vercel.app/cities/tokyo/ | Published (awaiting Vercel deploy) |
 | 2026-11-28T03:46:00Z | Copenhagen | Copenhagen City Guide: Nyhavn, Tivoli, Design, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1795837524/cityvora/cities/copenhagen-guide-featured.jpg | https://cityvora.vercel.app/cities/copenhagen/ | Published (awaiting Vercel deploy) |
