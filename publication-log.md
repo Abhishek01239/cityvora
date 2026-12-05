@@ -2,6 +2,7 @@
 
 | Timestamp (UTC) | City | Title | Image URL | Article URL | Status |
 |-----------------|------|-------|-----------|-------------|--------|
+| 2026-12-05T03:43:00Z | Valencia | Valencia City Guide: City of Arts and Sciences, Mercado Central, Paella, Beaches and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796442187/cityvora/cities/valencia-guide-featured.jpg | https://cityvora.vercel.app/cities/valencia/ | Published (awaiting Vercel deploy) |
 | 2026-12-04T03:50:00Z | Prague | Prague City Guide: Castle, Charles Bridge, Old Town Square, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796355802/cityvora/cities/prague-guide-featured.jpg | https://cityvora.vercel.app/cities/prague/ | Published (awaiting Vercel deploy) |
 | 2026-12-03T03:45:00Z | Seville | Seville City Guide: Alcázar, Cathedral, Plaza de España, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796269505/cityvora/cities/seville-guide-featured.jpg | https://cityvora.vercel.app/cities/seville/ | Published (awaiting Vercel deploy) |
 | 2026-12-02T03:44:00Z | Lima | Lima City Guide: Miraflores Malecón, Barranco, Centro Histórico, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796183016/cityvora/cities/lima-guide-featured.jpg | https://cityvora.vercel.app/cities/lima/ | Published (awaiting Vercel deploy) |
