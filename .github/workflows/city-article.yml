@@ -1,0 +1,27 @@
+name: City Article
+
+on:
+  schedule:
+    - cron: '0 3 * * *'  # Daily at 03:00 UTC (approx 08:30 IST)
+  workflow_dispatch:
+    inputs:
+      city:
+        description: 'City name to generate guide for'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Note
+        run: |
+          echo "Daily city article generation placeholder."
+          echo "Integrate with GROQ_API_KEY or external agent for full automation."
+          echo "Current successful manual/agent runs commit Markdown + Cloudinary images."
