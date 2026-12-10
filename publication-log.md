@@ -2,6 +2,7 @@
 
 | Timestamp (UTC) | City | Title | Image URL | Article URL | Status |
 |-----------------|------|-------|-----------|-------------|--------|
+| 2026-12-10T03:44:14Z | Montreal | Montreal City Guide: Old Montreal, Notre-Dame Basilica, Mount Royal, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796874202/cityvora/cities/montreal-guide-featured.jpg | https://cityvora.vercel.app/cities/montreal/ | Published (awaiting Vercel deploy) |
 | 2026-12-09T03:44:00Z | Ljubljana | Ljubljana City Guide: Castle, Triple Bridge, Old Town, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796787831/cityvora/cities/ljubljana-guide-featured.jpg | https://cityvora.vercel.app/cities/ljubljana/ | Published (awaiting Vercel deploy) |
 | 2026-12-08T03:50:00Z | Santiago | Santiago City Guide: Andes Views, Cerro San Cristóbal, Neighborhoods, Food and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796701593/cityvora/cities/santiago-guide-featured.jpg | https://cityvora.vercel.app/cities/santiago/ | Published (awaiting Vercel deploy) |
 | 2026-12-05T03:43:00Z | Valencia | Valencia City Guide: City of Arts and Sciences, Mercado Central, Paella, Beaches and Practical Tips | https://res.cloudinary.com/muc9b5sj/image/upload/v1796442187/cityvora/cities/valencia-guide-featured.jpg | https://cityvora.vercel.app/cities/valencia/ | Published (awaiting Vercel deploy) |
